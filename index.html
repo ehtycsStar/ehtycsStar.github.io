@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<!-- Bootstrap template designed for INFO1005 Website Design - 2024 -->
+<!-- Date: 19 April 2024  -->
+<!-- Author: Website Design Team -->
+
+<html lang="en" dir="ltr">
+
+<head>
+  <!-- Required Boostrap meta tags -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+
+  <!-- Other meta tags -->
+  <meta name="description" content="Tan Benney Portfolio Website">
+  <meta name="author" content="Tan Benney">
+
+    <!-- Bootstrap icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css">
+
+
+  <!-- Favicon -->
+<link rel="apple-touch-icon" sizes="180x180" href="img/favicon/apple-touch-icon.png">
+<link rel="icon" type="image/png" sizes="32x32" href="img/favicon/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="img/favicon/favicon-16x16.png">
+<link rel="manifest" href="img/favicon/site.webmanifest">
+
+  <!-- Google Font: Oswald and Montserrat - Note: it is a good practice to mention your selected typefaces in your comment -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;400;700&family=Oswald:wght@400;700&display=swap" rel="stylesheet">
+
+  <!-- Portfolio filter - Normalize -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/normalize/5.0.0/normalize.min.css">
+
+  <!-- Bootstrap core CSS -->
+  <!-- IDEA: this is where Boostrap's CSS is loaded in via their CDN - you don't need to include the actual files in your site folder, but they are usful to refer to-->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-4bw+/aepP/YC94hEpVNVgiZdgIC5+VKNBQNGCHeKRQN+PtmoHDEXuppvnDJzQIu9" crossorigin="anonymous">
+
+  <!-- Your custom styles for this template - must be after Bootstrap's link element to over ride it (load after) as needed -->
+  <link href="css/custom.css" rel="stylesheet">
+
+  <title>Simple Clothings Application </title>
+</head>
+
+<body>
+<header>
+<!-- NAVBAR - Start - Sourced: https://getbootstrap.com/docs/5.3/components/navbar/  -->
+<nav class="navbar navbar-expand-md navbar-light fixed-top">
+  <div class="container-fluid">
+  <a class="navbar-brand" href="index.html"><img class="img-fluid rounded-circle" src="img/favicon/favicon.ico" alt="star-logo"> </a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarCollapse" aria-controls="navbarCollapse" aria-expanded="false" aria-label="Toggle navigation">
+  <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarCollapse">
+  <ul class="navbar-nav mx-auto mb-2 mb-md-0">
+  <li class="nav-item">
+  <a class="nav-link active" aria-current="page" href="#top">Home</a>
+  </li>
+  <li class="nav-item">
+  <a class="nav-link" href="#aboutme">About Me</a>
+  </li>
+  <li class="nav-item">
+  <a class="nav-link" href="#portfolio">Portfolio</a>
+  </li>
+  <li class="nav-item">
+  <a class="nav-link" href="#testimonials">Testimonials</a>
+  </li>
+  <li class="nav-item">
+  <a class="nav-link" href="#contactme">Contact Me</a>
+  </li>
+  <li class="nav-item">
+  <a class="nav-link" href="pdf/resume.pdf" target="_blank">Resume</a></li>
+  </ul>
+  </div>
+  </div>
+</nav>
+<!-- NAVBAR - End -->
+
+<!-- HEROES - Start - source: https://getbootstrap.com/docs/5.3/examples/heroes/  -->
+<div class="px-4 pt-5 my-5 text-center">
+
+
+  <!-- TEXT ANIMATION - Start: https://www.cssportal.com/css-animated-text-generator/ -->
+  <div class="wrapper">
+    <svg>
+      <text x="50%" y="50%" dy=".35em" text-anchor="middle">
+        Tan Benney
+      </text>
+    </svg>
+  </div>
+  <!-- TEXT ANIMATION - End -->
+
+
+  <div class="col-lg-6 mx-auto bg-white">
+ <p>Hi, I’m Tan Benney — a Sydney-based clothing brand designer. I create streetwear graphics, logos, and prints that work on fabric. From concept sketches to production-ready files, I help brands build identities that stand out on tees, hoodies, and hang tags.</p>
+
+<!-- SOCIAL ICONS - Header - Start: https://icons.getbootstrap.com/ -->
+
+<!-- SOCIAL ICONS - Header - End -->
+
+  </div>
+  <div class="overflow-hidden">
+  <div class="container px-5">
+  <img src="img/favicon/apple-touch-icon.png" class="img-fluid heroimg" alt="Portrait of Maggie S" loading="lazy">
+  </div>
+  </div>
+</div>
+<!-- HEROES - End -->
+</header>
+
+    <!-- Content goes here -->
+<div class="container">
+<!-- CARDS - Start: https://getbootstrap.com/docs/5.3/components/card/ -->
+<div class="row row-cols-1 row-cols-md-3">
+  <div class="col mt-3 mb-3">
+    <div class="card h-100">
+      <img src="img/me.png" class="card-img-top" alt="Greyscale book cover image of Maggie in a box with the alphabet">
+      <div class="card-body">
+        <h2 id="aboutme" class="card-title"></h2>
+        <p class="card-text">Tan Benney is a Sydney-based clothing brand designer and garment developer with a focus on streetwear and premium label design.
+
+I specialise in creating custom graphics, logos, and prints that actually work on fabric - not just on screen. From concept sketches to production-ready files, I help emerging brands build an identity that stands out on hang tags, tees, and hoodies.
+
+My design approach is simple: clean typography, bold visuals, and details that hold up after 50 washes. I’m particularly interested in how branding translates from digital mockups to real garments people want to wear.
+
+When I’m not in Illustrator or on set for lookbook shoots, you’ll find me sourcing fabrics, testing prints, and studying what makes brands like Essentials and P.A.M. cut through.
+
+Let’s build your next collection.</p>
+        <p class="card-text"></p>
+
+<!-- FLIPBOX - Start: https://www.w3schools.com/howto/howto_css_flip_box.asp -->
+
+        <div class="flip-box">
+          <div class="flip-box-inner">
+        
+          <div class="flip-box-front">
+            <i class="fas fa-file-pdf brief fa-2x"></i>
+            <h2>Resume</h2>
+          </div>
+        
+          <div class="flip-box-back">
+            <h2 class="text-center">Want to see my resume?</h2>
+            <p><button type="submit" class="btn btn-outline-secondary btn-lg" onclick="window.open('pdf/resume.pdf'); return true;">Download my CV!</button></p>
+          </div>
+        
+          </div>
+          </div>
+
+<!-- FLIPBOX - End -->
+
+        </div>
+    </div>
+  </div>
+<div class="col mt-3 mb-3">
+  <div class="card h-100">
+    <img src="img/education.png" class="card-img-top" alt="Education">
+    <div class="card-body">
+      <h3 class="card-subtitle mb-2">Visual Communications (Graphic Design)</h3>
+      <h4 class="text-muted">University of Western Sydney</h4>
+      <p class="card-text">I am studying visual communication with a focus on branding and garment design for fashion labels.</p>
+      <p class="card-text">Key units and skills include:</p>
+      <ul>
+        <li><strong>102263 Brand Identity Design</strong> — creating logos, typography, and visual systems for clothing brands</li>
+        <li><strong>101922 Web & Digital Design</strong> — building portfolio websites using HTML, CSS, and responsive design</li>
+        <li><strong>Garment Tech & Production</strong> — preparing print files, tech packs, and understanding fabric/printing methods</li>
+      </ul>
+    </div>
+  </div>
+</div>
+  <div class="col mt-3 mb-3"> <!-- Skills card starts here -->
+  <div class="card h-100">
+      <img src="img/skills.png" class="card-img-top" alt="Greyscale book cover image of Maggie in a box with colours and shapes">
+<div class="card-body">
+  <h3 class="card-subtitle mb-2">Key skills Tan Benney brings to design and branding:</h3>
+  <ul>
+    <li><strong>Brand Identity Design</strong> — creating logos, typography, and visual systems for clothing brands</li>
+    <li><strong>Web & Digital Design</strong> — building portfolio websites using HTML, CSS, and responsive design</li>
+    <li><strong>Garment Tech & Production</strong> — preparing print files, tech packs, and understanding fabric/printing methods</li>
+    <li><strong>Adobe Creative Suite</strong> — skilled in Illustrator, Photoshop, InDesign for visual communication</li>
+  </ul>
+</div>
+<!-- CARDS - end -->
+</div>
+<!-- Container - End -->
+
+
+</div>
+</div>
+</div>
+<!-- Container - Start -->
+<div class="container">
+
+<div class="row">
+  <div class="col">
+  <h2 id="portfolio">Portfolio Gallery</h2>
+  <p class="intro">Welcome to my clothing branding and garment design work. Below are examples of custom tees, prints, and label design I’ve created for streetwear brands and clients.
+
+Click any piece to see the full design.</p>
+  </div>
+  </div>
+
+
+  <!-- LIGHTBOX - Start of image gallery - sourced from: https://www.cssscript.com/lightbox-gallery-bootstrap-5/ -->
+  <div class="row">
+  <a href="img/T-shirt.png" data-toggle="lightbox" data-gallery="mixedgallery" class="col-sm-4">
+  <img src="img/T-shirt.png" alt="Example of Maggie S Illustration work" class="img-fluid lights">
+  </a>
+
+  <a href="img/logo.png" data-toggle="lightbox" data-gallery="mixedgallery" class="col-sm-4">
+  <img src="img/logo.png" alt="Example of Maggie S Photography work" class="img-fluid lights">
+  </a>
+
+  <a href="img/Collar.png" data-toggle="lightbox" data-gallery="mixedgallery" class="col-sm-4">
+  <img src="img/Collar.png" alt="Example of Maggie S Magazine work" class="img-fluid lights">
+  </a>
+  </div>
+
+ 
+  <!-- LIGHTBOX - End of image gallery -->
+</div>
+<!-- Container - End -->
+
+
+<!-- Container - Start -->
+
+<!-- ACCORDION BLOG POST - Start: Adapted from https://getbootstrap.com/docs/5.3/components/accordion/ -->
+
+<!-- ACCORDION BLOG POST - End -->
+</div>
+<!-- Container - End -->
+
+<!-- Container - Start -->
+
+
+<!-- PORTFOLIO FILTER - Start: https://www.codehim.com/bootstrap/portfolio-filter-gallery-bootstrap-5/ -->
+
+<!-- PORTFOLIO FILTER - End -->
+
+</div>
+</div>
+</div>
+<!-- Container - End -->
+
+
+<!-- Container - Start -->
+  <div class="container">
+    <!-- TESTIMONIAL - start of cards sourced from: https://mdbootstrap.com/snippets/standard/marta-szymanska/2974904#html-tab-view -->
+
+    <div class="row d-flex justify-content-center">
+    <div class="col">
+    <h2 id="testimonials" class="mb-4">Testimonials</h2>
+    <p class="mb-4 pb-2 mb-md-5 pb-md-0 intro">Want to hear what clients and collaborators think? Read any testimonial below for insights into how I approach clothing branding, garment design, and working with fashion brands.
+
+From logo design to custom prints, here’s what people say about working with me.</p>
+
+    </div>
+  </div>
+
+    <div class="row text-center">
+    <div class="col-md-4 mb-5 mb-md-0 cardback">
+    <div class="card testimonial-card h-100">
+    <div class="card-up"></div>
+    <div class="avatar mx-auto bg-white">
+    <img src="img/Test1.png" alt="Portrait photo of Rupert Murdoch" class="rounded-circle img-fluid">
+    </div>
+      <div class="card-body">
+      <h4 class="mb-4">Henry Nyugen (Model)</h4>
+      <hr>
+                <p class="dark-grey-text mt-4">
+                  <i class="fas fa-quote-left pe-2"></i>"I’ve worn a lot of branded merch, but Tan’s clothing designs actually fit the brief. He designed the polo for me knowing I’d be moving on set all day - breathable fabric, clean embroidery, nothing cheap. The branding was subtle but stood out. You can tell he cares about both design and how people actually wear the clothes."</p>
+                </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-5 mb-md-0 -0 cardback">
+            <div class="card testimonial-card h-100">
+              <div class="card-up"></div>
+              <div class="avatar mx-auto bg-white">
+                <img src="img/Test2.png" alt="Portrait photo of Bill Gates" class="rounded-circle img-fluid">
+              </div>
+              <div class="card-body">
+                <h4 class="mb-4">Cy Lee (Brand Owner)</h4>
+                <hr>
+                <p class="dark-grey-text mt-4">
+                  <i class="fas fa-quote-left pe-2"></i>"Tan completely transformed our clothing brand identity. From the logo to the hang tags, every design felt authentic to StreetThreads. He understood our target market instantly and delivered 3 logo concepts within 48 hours. The branding now looks premium on our tees and hoodies. Best decision we made for the launch."</p>
+                 </div>
+            </div>
+          </div>
+          <div class="col-md-4 mb-0 cardback">
+            <div class="card testimonial-card h-100">
+              <div class="card-up"></div>
+              <div class="avatar mx-auto bg-white">
+                <img src="img/Test3.png" alt="Portrait photo of Steve Jobs" class="rounded-circle img-fluid">
+              </div>
+              <div class="card-body">
+                <h4 class="mb-4">Lee Park (Model)</h4>
+                <hr>
+                <p class="dark-grey-text mt-4">
+                  <i class="fas fa-quote-left pe-2"></i>"Working with Tan on the StreetThreads lookbook shoot was unreal. He designed the graphics on the tees himself, and they photographed perfectly. Tan was on set giving feedback about how the prints would read on camera. He thinks like both a designer and a stylist. Made my job so much easier."</p>
+                  </div>
+            </div>
+          </div>
+        </div>
+<!-- TESTIMONIAL - end of cards -->
+
+
+    </div>
+    <!-- Container End -->
+
+<!-- Container - Start -->
+    <div class="container">
+    <div class="row">
+    <div class="col">
+    <h2 id="contactme">Work With Me</h2>
+        <p class="intro">Whether you’re a clothing brand, fashion startup, or need custom streetwear designs, I can help. 
+
+If you want to commission custom graphics, rebrand your label, or collaborate on a new collection, get in touch. Use the form below, email me directly, or message me on Instagram and LinkedIn.
+
+I’m always keen to hear about new projects.</p>
+      <p><strong>I am looking forward to hearing from you!</strong></p>
+
+<!-- FORM - Start - Sourced from: https://www.bootdey.com/snippets/view/contact-page-section -->
+
+    <div class="row flex-row-reverse">
+      <div class="col-md-7 col-lg-8 m-15px-tb formcol">
+        <div class="contact-form">
+         <form action="/" method="post" class="contactform contact_form" id="contact_form">
+          <div class="returnmessage valid-feedback p-15px-b" data-success="Your message has been received, We will contact you soon."></div>
+          <div class="empty_notice invalid-feedback p-15px-b"><span>Please Fill Required Fields</span></div>
+        <div class="row">
+            <div class="col-md-6 formcol">
+            <div class="form-group">
+            <input id="name" type="text" placeholder="Full Name" class="form-control">
+          </div>
+            </div>
+            <div class="col-md-6 formcol">
+            <div class="form-group">
+          <input id="email" type="text" placeholder="Email Address" class="form-control">
+            </div>
+              </div>
+            <div class="col-12 formcol">
+            <div class="form-group">
+            <input id="subject" type="text" placeholder="Subject" class="form-control">
+            </div>
+              </div>
+            <div class="col-md-12 formcol">
+            <div class="form-group">
+            <textarea id="message" placeholder="Message" class="form-control" rows="3"></textarea>
+            </div>
+          </div>
+          <div class="col-md-12 formcol">
+            <div class="send">
+            <a id="send_message" class="px-btn theme formanchor" href="#"><span>Contact Us</span> <i class="arrow"></i></a>
+          </div>
+          </div>
+          </div>
+          </form>
+          </div>
+            </div>
+            <div class="col-md-5 col-lg-4 m-15px-tb formcol">
+                <div class="contact-name">
+                    <h5>Mail</h5>
+                    <p> <a class="formanchor" href="mailto:maggie@gmail.com">tanbenney2@gmail.com</a></p>
+                </div>
+                <div class="contact-name">
+                    <h5>Visit My Studio</h5>
+                    <p>2/167 George Street<br>Sydney NSW 2000, Australia</p>
+                </div>
+                <div class="contact-name">
+                    <h5>Phone</h5>
+                    <p> <a class="formanchor" href="tel:12345678">+61 3992 4419</a> </p>
+                </div>
+                <div class="social-share nav">
+                    <a class="instagram" href="https://instagram.com">
+                        <i class="bi bi-instagram"></i>
+                    </a>
+                    <a class="behance" href="https://behance.com">
+                        <i class="bi bi-behance"></i>
+                    </a>
+                    <a class="linkedin" href="https://linkedin.com">
+                        <i class="bi bi-linkedin"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+<!-- FORM - End -->
+</div>
+</div>
+<!-- Container - End -->
+
+<!-- FLOATING STICKY SOCIAL MEDIA - Start: https://www.w3schools.com/howto/howto_css_sticky_social_bar.asp -->
+
+<!-- FLOATING STICKY SOCIAL MEDIA - End -->
+
+
+
+<!-- FOOTER - Start -->
+<div class="container footer my-3 py-3">
+<div class="row">
+<div class="col">
+
+<!-- Footer information and social media links -->
+  <p class="text-center mt-3">
+  <a class="footsocial" href="tel:1800MaggieS"><i class="bi bi-telephone fs-1 p-2"></i></a>
+  <a class="footsocial" href="https://www.instagram.com" target="_blank"><i class="bi bi-instagram fs-1 p-2"></i></a>
+  <a class="footsocial" href="mailto:maggies@gmail.com" target="_blank"><i class="bi bi-envelope fs-1 p-2"></i></a>
+  <a class="footsocial" href="https://www.linkedin.com" target="_blank"><i class="bi bi-linkedin fs-1 p-2"></i></a>
+  </p>
+</div>
+<!-- FOOTER - End -->
+
+<!-- =================No Content below here========================= -->
+    <!-- Bootstrap JavaScript================================================== -->
+  <!-- Placed at the end of the document so the pages load faster -->
+
+  <!--  BOOTSTRAP BUNDLE WITH POPPER - Start -->
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.1/dist/js/bootstrap.bundle.min.js" integrity="sha384-HwwvtgBNo3bZJJLYd8oVXjrBZt8cqVSpeBNS5n7C8IVInixGAoxmnlMuBnhbgrkm" crossorigin="anonymous"></script>
+
+  <!--  BOOTSTRAP BUNDLE WITH POPPER - End -->
+
+  <!-- LIGHTBOX JS - Start -->
+  <script src="https://cdn.jsdelivr.net/npm/bs5-lightbox@1.2.8/bs5-lightbox.min.js"></script>
+  <!-- LIGHTBOX JS - End -->
+
+<!-- PORTFOLIO FILTER - Start -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.1.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mixitup/2.1.11/jquery.mixitup.min.js"></script>
+
+<script>
+$(function () {
+		
+	var filterList = {
+	
+		init: function () {
+		
+			// https://mixitup.kunkalabs.com/
+			$('#gallery').mixItUp({
+				selectors: {
+  			  target: '.gallery-item',
+  			  filter: '.filter'	
+  		  },
+  		  load: {
+    		  filter: '.print, .strategy, .logo, .web' // show all items on page load.
+    		}     
+			});								
+		
+		}
+
+	};
+	
+	// Filter ALL the things
+	filterList.init();
+	
+});
+</script>
+<!-- PORTFOLIO FILTER - End -->
+
+</body>
+</html>
+
+<!-- Bootstrap 5 template designed for INFO1005 Website Design- 2024 -->
